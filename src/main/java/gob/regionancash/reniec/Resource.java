@@ -79,6 +79,7 @@ public class Resource  extends SOAPClient{
     
     @POST
     public Object hello(Map params) throws Exception {
+		System.out.println("params: "+params);
 		String out="json";
 		return client
 		.target("https://ws5.pide.gob.pe/Rest/Reniec/Consultar?nuDniUsuario="+nuDniUsuario+"&password="+password+"&nuRucUsuario="+nuRucUsuario+"&out="+out+"&nuDniConsulta="+params.get("dni")).request().get(String.class);
