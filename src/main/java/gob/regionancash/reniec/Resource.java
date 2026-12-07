@@ -35,7 +35,7 @@ import java.io.IOException;
 import java.io.InputStream;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 
-@Path("/")
+@Path("")
 @Consumes(MediaType.APPLICATION_JSON)
 @Produces(MediaType.APPLICATION_JSON)
 public class Resource  extends SOAPClient{
@@ -61,8 +61,6 @@ public class Resource  extends SOAPClient{
     
     
 	@GET
-	@Produces(MediaType.APPLICATION_XML)
-	@Consumes(MediaType.APPLICATION_XML)
 	@Path("Consultar")
 	public String Consultar(
 			@QueryParam("nuDniConsulta") String nuDniConsulta,
