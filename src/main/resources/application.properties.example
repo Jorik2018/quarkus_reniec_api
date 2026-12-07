@@ -2,9 +2,9 @@ quarkus.http.port=
 #quarkus.log.category."org.apache.http".level=DEBUG
 
 mp.jwt.verify.publickey.location=
-
+mp.jwt.verify.issuer=https://example.com/issuer
 %test.mp.jwt.verify.publickey.location= 
-mp.jwt.verify.issuer=
+
 
 quarkus.http.auth.permission.permit1.policy=permit
 quarkus.http.auth.permission.permit1.paths=/
